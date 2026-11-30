@@ -3,7 +3,7 @@
 **AI/ML Engineering Lead | Production ML, GenAI & Conversational AI**  
 📍 Bengaluru, India
 
-I have 16 years of professional experience, including 13+ years delivering AI and analytics solutions across telecom and other industries. At AT&T, I lead a team of six and remain hands-on with model development, evaluation, data pipelines, and production deployment.
+I have 16 years of professional experience, including 12+ years delivering AI and analytics solutions across telecom and other industries. At AT&T, I lead a team of six and remain hands-on with model development, evaluation, data pipelines, and production deployment.
 
 My recent work focuses on customer-care AI: retrieval-based agent assistance, conversation intelligence, LLM-based quality assurance, and domain-specific language models. I also build predictive models for customer segmentation, collections, and operational forecasting.
 

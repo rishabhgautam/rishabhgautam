@@ -28,5 +28,5 @@ My recent work focuses on customer-care AI: retrieval-based agent assistance, co
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/rishabh-gautam-8a600216)
+- [LinkedIn](https://www.linkedin.com/in/rishabhgautam101)
 - [GitHub](https://github.com/rishabhgautam)
